@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "lmdd"
+version = "0.1.0"
+description = "LMDD - Hallucination Mitigation for MLLMs"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["plugins*"]
+
+[tool.setuptools.package-dir]
+plugins = "plugins"

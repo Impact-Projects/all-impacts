@@ -1,0 +1,218 @@
+/* ============================================================
+   LMDD Web UI — Theme Tokens
+   CSS custom properties for light/dark theming.
+   All color values MUST be referenced via var(--token).
+   ============================================================ */
+
+:root {
+  /* ---- Color Tokens (Light) ---- */
+
+  /* Backgrounds */
+  --bg-primary: #F8F9FA;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #F0F1F3;
+
+  /* Text */
+  --text-primary: #1A1D23;
+  --text-secondary: #5B6170;
+  --text-muted: #9CA3AF;
+
+  /* Borders */
+  --border-default: #E2E4E9;
+  --border-focus: #3B82F6;
+  --border-radius-sm: 4px;
+  --border-radius-md: 6px;
+  --border-radius-lg: 8px;
+  --border-radius-xl: 12px;
+  --border-radius-full: 9999px;
+
+  /* Accent colors */
+  --accent-blue: #2563EB;
+  --accent-blue-hover: #1D4ED8;
+  --accent-blue-light: #DBEAFE;
+  --accent-green: #16A34A;
+  --accent-green-hover: #15803D;
+  --accent-green-light: #DCFCE7;
+  --accent-red: #DC2626;
+  --accent-red-hover: #B91C1C;
+  --accent-red-light: #FEE2E2;
+  --accent-amber: #D97706;
+  --accent-amber-hover: #B45309;
+  --accent-amber-light: #FEF3C7;
+  --accent-purple: #7C3AED;
+  --accent-purple-hover: #6D28D9;
+  --accent-purple-light: #EDE9FE;
+
+  /* Surface colors */
+  --surface-overlay: rgba(0, 0, 0, 0.45);
+  --surface-highlight: rgba(37, 99, 235, 0.08);
+  --surface-danger-subtle: rgba(220, 38, 38, 0.08);
+
+  /* ---- Shadow Tokens ---- */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.06), 0 2px 4px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.08), 0 4px 6px rgba(0, 0, 0, 0.04);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.10), 0 8px 10px rgba(0, 0, 0, 0.04);
+  --shadow-focus: 0 0 0 3px rgba(37, 99, 235, 0.25);
+
+  /* ---- Spacing Tokens (4px base) ---- */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* ---- Typography Tokens ---- */
+  --font-family-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-family-code: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace;
+
+  /* Font size scale (base 14px, ratio 1.25) */
+  --font-size-hero: 2.441rem;   /* ~39px */
+  --font-size-h1: 1.953rem;     /* ~31px */
+  --font-size-h2: 1.563rem;     /* ~25px */
+  --font-size-h3: 1.25rem;      /* ~20px */
+  --font-size-h4: 1rem;         /* ~16px */
+  --font-size-body: 0.875rem;   /* ~14px */
+  --font-size-small: 0.75rem;   /* ~12px */
+  --font-size-xs: 0.625rem;     /* ~10px */
+  --font-size-code: 0.8125rem;  /* ~13px */
+
+  /* Line heights */
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+
+  /* Font weights */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Letter spacing */
+  --letter-spacing-tight: -0.025em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.025em;
+
+  /* ---- Transition Tokens ---- */
+  --transition-fast: 100ms ease-out;
+  --transition-normal: 150ms ease-out;
+  --transition-slow: 250ms ease-out;
+  --transition-spring: 300ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ---- Layout Tokens ---- */
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 60px;
+  --top-nav-height: 56px;
+  --status-bar-height: 28px;
+  --content-max-width: 1280px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+
+  /* ---- Z-index Scale ---- */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal-backdrop: 300;
+  --z-modal: 310;
+  --z-toast: 400;
+  --z-tooltip: 500;
+}
+
+/* ============================================================
+   Dark Mode — via data-theme attribute
+   ============================================================ */
+[data-theme="dark"] {
+  /* Backgrounds */
+  --bg-primary: #1A1D23;
+  --bg-secondary: #22252D;
+  --bg-tertiary: #2A2D35;
+
+  /* Text */
+  --text-primary: #F8F9FA;
+  --text-secondary: #9CA3AF;
+  --text-muted: #5B6170;
+
+  /* Borders */
+  --border-default: #383B44;
+  --border-focus: #60A5FA;
+
+  /* Accent colors */
+  --accent-blue: #3B82F6;
+  --accent-blue-hover: #60A5FA;
+  --accent-blue-light: #1E3A5F;
+  --accent-green: #22C55E;
+  --accent-green-hover: #4ADE80;
+  --accent-green-light: #14532D;
+  --accent-red: #EF4444;
+  --accent-red-hover: #F87171;
+  --accent-red-light: #450A0A;
+  --accent-amber: #F59E0B;
+  --accent-amber-hover: #FBBF24;
+  --accent-amber-light: #451A03;
+  --accent-purple: #8B5CF6;
+  --accent-purple-hover: #A78BFA;
+  --accent-purple-light: #2E1065;
+
+  /* Surface */
+  --surface-overlay: rgba(0, 0, 0, 0.65);
+  --surface-highlight: rgba(59, 130, 246, 0.15);
+  --surface-danger-subtle: rgba(239, 68, 68, 0.15);
+
+  /* Shadows — darker in dark mode */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.30), 0 1px 2px rgba(0, 0, 0, 0.20);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.35), 0 2px 4px rgba(0, 0, 0, 0.25);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.40), 0 4px 6px rgba(0, 0, 0, 0.30);
+  --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.50), 0 8px 10px rgba(0, 0, 0, 0.35);
+  --shadow-focus: 0 0 0 3px rgba(59, 130, 246, 0.40);
+}
+
+/* ============================================================
+   Dark Mode — prefers-color-scheme fallback
+   When no data-theme is set, respects OS preference.
+   ============================================================ */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) {
+    --bg-primary: #1A1D23;
+    --bg-secondary: #22252D;
+    --bg-tertiary: #2A2D35;
+    --text-primary: #F8F9FA;
+    --text-secondary: #9CA3AF;
+    --text-muted: #5B6170;
+    --border-default: #383B44;
+    --border-focus: #60A5FA;
+    --accent-blue: #3B82F6;
+    --accent-blue-hover: #60A5FA;
+    --accent-blue-light: #1E3A5F;
+    --accent-green: #22C55E;
+    --accent-green-hover: #4ADE80;
+    --accent-green-light: #14532D;
+    --accent-red: #EF4444;
+    --accent-red-hover: #F87171;
+    --accent-red-light: #450A0A;
+    --accent-amber: #F59E0B;
+    --accent-amber-hover: #FBBF24;
+    --accent-amber-light: #451A03;
+    --accent-purple: #8B5CF6;
+    --accent-purple-hover: #A78BFA;
+    --accent-purple-light: #2E1065;
+    --surface-overlay: rgba(0, 0, 0, 0.65);
+    --surface-highlight: rgba(59, 130, 246, 0.15);
+    --surface-danger-subtle: rgba(239, 68, 68, 0.15);
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.30), 0 1px 2px rgba(0, 0, 0, 0.20);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.35), 0 2px 4px rgba(0, 0, 0, 0.25);
+    --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.40), 0 4px 6px rgba(0, 0, 0, 0.30);
+    --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.50), 0 8px 10px rgba(0, 0, 0, 0.35);
+    --shadow-focus: 0 0 0 3px rgba(59, 130, 246, 0.40);
+  }
+}
